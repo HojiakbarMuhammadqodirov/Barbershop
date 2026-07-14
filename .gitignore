@@ -1,0 +1,19 @@
+# Local tooling / editor config
+.claude/
+.vscode/
+.qodo/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies / build output (in case a build step is added later)
+node_modules/
+dist/
+.vercel/
+
+# Logs & env
+*.log
+.env
+.env.*
